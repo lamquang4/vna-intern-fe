@@ -1,4 +1,6 @@
-# THỰC TẬP CÔNG TY VNA GROUP - FRONTEND
+# THỰC TẬP FRONTEND DEVELOPER TẠI CÔNG TY CÔNG NGHỆ QUỐC TẾ VNA
+
+Phần mềm Quản lý - Tạo lập cơ sở dữ liệu An toàn vệ sinh lao động (TTS) dành cho Sở và Doanh nghiệp trên địa bàn TP. Hồ Chí Minh. Trong 8 tuần thực tập (08/10/2026 - 03/12/2026) xây dựng toàn bộ phần giao diện Frontend của hệ thống dựa trên thiết kế Figma.
 
 ![](docs/images/ui1.png)
 
@@ -9,9 +11,9 @@
 | Nhóm            | Thư viện                                                                        |
 | --------------- | ------------------------------------------------------------------------------- |
 | Framework       | Next.js 16, React 19                                                            |
-| Data fetching   | Axios, TanStack React Query                                                     |
+| Data fetching   | Axios, TanStack Query                                                           |
 | Form & validate | React Hook Form, Zod                                                            |
-| Xác thực        | js-cookie,jwt-decode                                                            |
+| Xác thực        | js-cookie, jwt-decode                                                           |
 | Giao diện       | Tailwind CSS, clsx, tailwind-merge, lucide-react, next-themes                   |
 | Tiện ích khác   | react-datepicker, date-fns, react-hot-toast, react-spinners, docx-preview, nuqs |
 
